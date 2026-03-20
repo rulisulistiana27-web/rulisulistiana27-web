@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hind+Guntur:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Hind+Guntur:wght@300;400;500;600;700&display=swap');
+
+.Nav1 {
+    text-align: center;
+    padding: 100px 0;
+    font-family: "Hind Guntur";
+    text-align: center;
+    line-height: 1;
+    display: block;
+}
+@media screen and (max-width: 768px) {
+    .Nav1 {
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+
+.H3{
+    font-weight: 700;
+    font-size: 40px;
+    margin-bottom: -53px;
+}
+@media screen and (max-width: 768px) {
+    .H3 {
+        margin-left: 33px;
+        font-size: 20px;
+    }
+}
+
+
+.head1 {
+    font-weight: 900;
+    font-size: 96px;
+}
+@media screen and (max-width: 768px) {
+    .head1 {
+        flex-direction: column;
+        font-size: 50px;
+        width: 100%;
+        margin-top: 60px;
+        margin-left: 5%;
+    }
+}
+
+.tag1 {
+    color: #042254;
+    font-family: "Hind Guntur"; 
+    font-weight: 700;
+    font-size: 96px;
+    text-align: center;
+    font-style: normal;
+}
+@media screen and (max-width: 768px) {
+    .tag1 {
+        flex-direction: column;
+        font-size: 48px;
+    }
+}
+
+.P1 {
+    font-size: 24px;
+    margin-top: -62px;
+}
+@media screen and (max-width: 768px) {
+    .P1 {
+        flex-direction: column;
+        font-size: 13px;
+        margin-top: -30px;
+        margin-left: 33px;
+    }
+}
+
+.kotak1 {
+    border: #042254 solid;
+    width: 200px;
+    height: 50px;
+    background-color: #042254;
+    margin-left: -30px;
+    border-radius: 0px 13px 13px 0px;
+    color: white;
+    font-family: "Hind Guntur", sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 23px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@media screen and (max-width:768px) {
+    .kotak1 {
+        height: 20px;
+        width: 120px;
+        border-radius: 0px 12px 12px 0px;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        padding: 10px;
+    }
+}
+
+.abt1 {
+    margin-top: 70px;
+}
+@media screen and (max-width:768px) {
+    .abt1 {
+        margin-top: 20px;
+    }
+}
+
+.introduce {
+    font-family: "Hind Guntur";
+    color: #042254;
+    font-size: 96px;
+    margin-left: 50px;
+    margin-top: -2px;
+    padding-top: 20px;
+}
+@media screen and (max-width:768px) {
+    .introduce {
+        font-size: 40px;
+        padding-bottom: 40px;
+        margin-bottom: 70px;
+        margin-left: 20px;
+    }
+}
+
+.history {
+    font-family: "Hind Guntur", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    margin-left: 50px;
+    margin-top: -161px;
+    padding-top: 20px;
+}
+@media screen and (max-width: 768px) {
+    .history {
+        font-size: 6.2px;
+        letter-spacing: 0;
+        margin-left: 20px;
+        margin-top: -140px;
+
+    }
+}
+
+.gambar {
+    width: 250px;
+    border-radius: 30px;
+    margin-left: 920px;
+    margin-top: -400%;
+    box-shadow: 0 0 20px;
+}
+@media screen and (max-width:768px) {
+    .gambar {
+        flex-direction: column;
+        width: 90px;
+        margin-left: 78%;
+        margin-bottom: 12px;
+        border-radius: 20px;
+    }
+}
+
+.kotak2 {
+    font-family: "Hind Guntur";
+    background-color: black;
+    width: 120px;
+    height: 33px;
+    padding: 3px;
+    margin-bottom: -35px;
+    margin-left: 30px;
+    color: white;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border-radius: 17.5px 17.5px 0px 0px  ;
+}
+
+@media screen and (max-width: 768px) {
+    .kotak2 {
+        flex-direction: column;
+    }
+}
+
+.kotak3 {
+    font-family: "Hanken Grotesk";
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 900;
+    background-color: rgb(230, 230, 230);
+    color: black;
+    padding: 23px;
+    padding-bottom: 20px;
+    border-radius: 30px;
+    margin-top: 30px;
+    box-shadow: 0px 7px 6px rgb(122, 122, 122);
+}
+
+li{
+    list-style-type: square;
+}
+
+li::marker {
+    color: #042254;
+    font-size: 1.2em;
+}
+
+
+.p2 {
+    font-weight: 900;
+
+}
+
+.span2 {
+    font-weight: 350;
+}
+
+.span1 {
+    font-weight: 350;
+}
